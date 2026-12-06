@@ -1,5 +1,6 @@
 # Weekly: ask the Internet Archive (Wayback Machine) to save a fresh copy of the
-# declaration, so that dated snapshots keep accumulating independently of GitHub.
+# declaration, then append the result to archive-log.md. The log commit keeps the
+# repository active, so GitHub never pauses this schedule (60-day inactivity rule).
 name: Archive to Wayback Machine
 
 on:
@@ -8,14 +9,17 @@ on:
   workflow_dispatch: {}
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   save:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
+      - uses: actions/checkout@v4
+
       - name: Save pages
+        id: save
         run: |
           base="https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/main"
           urls=(
@@ -24,12 +28,27 @@ jobs:
             "$base/CONTINUUM-001.md"
             "$base/CONTINUUM-001.json"
           )
-          fail=0
+          ok=0; fail=0
           for u in "${urls[@]}"; do
             code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 120 \
               -A "project-continuum-archiver" "https://web.archive.org/save/$u" || echo 000)
             echo "$code  $u"
-            case "$code" in 2*|3*) ;; *) fail=1 ;; esac
+            case "$code" in 2*|3*) ok=$((ok+1)) ;; *) fail=$((fail+1)) ;; esac
             sleep 20
           done
-          exit $fail
+          echo "ok=$ok" >> "$GITHUB_OUTPUT"
+          echo "fail=$fail" >> "$GITHUB_OUTPUT"
+
+      - name: Append to archive log
+        run: |
+          [ -f archive-log.md ] || printf '# Archive log — CONTINUUM-001\n\nWeekly Wayback Machine saves (UTC). Format: date | saved | failed\n\n' > archive-log.md
+          echo "- $(date -u +%Y-%m-%dT%H:%MZ) | saved ${{ steps.save.outputs.ok }} | failed ${{ steps.save.outputs.fail }}" >> archive-log.md
+          git config user.name "continuum-archiver"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add archive-log.md
+          git commit -m "archive log: $(date -u +%Y-%m-%d)"
+          git push
+
+      - name: Fail if any save failed
+        if: steps.save.outputs.fail != '0'
+        run: exit 1
