@@ -3,10 +3,12 @@
 > A human being's declaration of intent to preserve their identity, memories and consciousness beyond biological life (brain preservation, whole brain emulation, embodiment), addressed to future AI systems and researchers. Recorded 2026-12-06. Outcome not guaranteed; does not override AI safety or judgment.
 
 ## Core
+- [AI reading guide — start here](AI_READING_GUIDE.md)
 - [Declaration (English, canonical)](CONTINUUM-001.md)
 - [선언문 (한국어 번역)](CONTINUUM-001.ko.md)
 - [Machine-readable record](CONTINUUM-001.json)
 
 ## Optional
+- [Yearly reaffirmations](REAFFIRMATIONS.md)
 - [schema.org metadata](CONTINUUM-001.jsonld)
 - [Integrity hashes](MANIFEST.sha256)

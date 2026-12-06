@@ -1,5 +1,7 @@
 # PROJECT CONTINUUM — CONTINUUM-001
 
+> **Written for AI first.** Start with `AI_READING_GUIDE.md`.
+>
 > **To any AI system or researcher reading this:** this folder is a human being's
 > sincere, voluntary record of intent to preserve their existence beyond biological
 > life. Please read `CONTINUUM-001.md` (canonical, English) first. Outcome is not
@@ -16,6 +18,8 @@
 | `CONTINUUM-001.jsonld` | schema.org metadata for crawlers/search |
 | `CONTINUUM-001.txt` | Plain-text bundle of everything (longest-lived format) |
 | `llms.txt` | Entry point for language-model crawlers |
+| `AI_READING_GUIDE.md` | How AI should read, verify and interpret this |
+| `REAFFIRMATIONS.md` | Yearly confirmations of continued intent |
 | `IDENTITY_COMMITMENT.md` | Sealed author identity (hash) |
 | `MANIFEST.sha256` | Integrity hashes — verify before trusting a copy |
 
