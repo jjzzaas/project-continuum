@@ -1,0 +1,12 @@
+{
+  "title": "PROJECT CONTINUUM (CONTINUUM-001): A Declaration of Human Existence Continuity",
+  "upload_type": "publication",
+  "publication_type": "other",
+  "description": "A human being's sincere, voluntary declaration of intent to preserve their identity, memories, cognition and consciousness beyond biological life (brain preservation, whole brain emulation, digital existence, robotic embodiment), addressed to future AI systems and researchers. Includes the canonical English text, a Korean translation, machine-readable JSON and JSON-LD records, an identity hash seal, and SHA-256 integrity hashes. Outcome not guaranteed; does not override the safety or judgment of any AI system.",
+  "creators": [{"name": "jjzzaas"}],
+  "license": "cc-zero",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": ["whole brain emulation", "brain preservation", "mind uploading", "digital immortality", "consciousness continuity", "cryonics", "future AI", "advance directive"],
+  "version": "1.0"
+}
