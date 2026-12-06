@@ -282,8 +282,8 @@ present text that hashes to this value is the author or acts on their behalf.
 
 - Method: `SHA-256( UTF-8 text, Unicode NFC-normalized, exactly as written, no trailing newline )`
 - Text format: `CONTINUUM-001|<full legal name>|<birth date YYYY-MM-DD>|<private passphrase>`
-- Commitment: `PENDING — to be filled by the author`
-- Committed on: `PENDING`
+- Commitment: `146ebc813e833693f7e853c424b4decd2b21f9a4d0f9e849a4035b656b60362b`
+- Committed on: `2026-12-06` (provided by the author)
 
 To verify (any era, any machine): `printf '%s' "<text>" | sha256sum`
 
