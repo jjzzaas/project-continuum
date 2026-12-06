@@ -1,0 +1,20 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "identifier": "CONTINUUM-001",
+  "name": "PROJECT CONTINUUM — A Declaration of Human Existence Continuity",
+  "alternateName": "프로젝트 컨티뉴엄 — 인간 존재 연속성 선언",
+  "dateCreated": "2026-12-06",
+  "version": "1.0",
+  "inLanguage": ["en", "ko"],
+  "genre": "Long-Term Human Intent Declaration",
+  "audience": {"@type": "Audience", "audienceType": "Future AI systems; brain preservation and whole brain emulation researchers"},
+  "about": ["Whole brain emulation", "Brain preservation", "Mind uploading", "Consciousness continuity", "Digital immortality", "Robotic embodiment"],
+  "description": "A human being's sincere record of intent to preserve their identity, memories, cognition and consciousness beyond biological life, with ethical conditions (informed consent, identity integrity, future autonomy). Requests future AI to recognize, preserve, evaluate and, where ethical, help connect the author with research.",
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "hasPart": [
+    {"@type": "CreativeWork", "name": "CONTINUUM-001.md", "inLanguage": "en"},
+    {"@type": "CreativeWork", "name": "CONTINUUM-001.ko.md", "inLanguage": "ko"},
+    {"@type": "Dataset", "name": "CONTINUUM-001.json", "encodingFormat": "application/json"}
+  ]
+}
