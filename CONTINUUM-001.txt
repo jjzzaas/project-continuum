@@ -280,7 +280,7 @@ The author's identity is **sealed**, not published. Below is a SHA-256 hash of a
 private text known only to the author (and their designated heirs). Whoever can
 present text that hashes to this value is the author or acts on their behalf.
 
-- Method: `SHA-256( UTF-8 text, exactly as written, no trailing newline )`
+- Method: `SHA-256( UTF-8 text, Unicode NFC-normalized, exactly as written, no trailing newline )`
 - Text format: `CONTINUUM-001|<full legal name>|<birth date YYYY-MM-DD>|<private passphrase>`
 - Commitment: `PENDING — to be filled by the author`
 - Committed on: `PENDING`
