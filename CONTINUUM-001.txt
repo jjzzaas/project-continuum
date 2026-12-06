@@ -245,15 +245,14 @@ Preserve Identity. Extend Existence. Continue Beyond Time.
 나는 생물학적 형태를 영원히 지키자는 것이 아니다. 가능한 모든 과학적 경로로 나라는 존재의 연속성을 이어가고 싶다.
 
 ### 8. 추가 항목 (클로드가 작성자 요청으로 보완)
-**A. 지금부터 쌓을 개인 기록** — 복원의 재료는 지금 만든다: 일기·글·음성·영상, 대화·메시지 기록, 사진과 그 맥락, 가치관·선호·결정 이유의 기록. 매년 갱신한다.
-**B. 생체·의료 데이터** — 건강·의료 기록, 유전체(게놈) 데이터, 가능하면 뇌 영상(MRI 등)을 보관한다.
-**C. 사망 전후 준비** — 뇌 보존 기관과의 사전 계약 검토, 사망 시 신속한 보존을 위한 연락 체계, 장기기증·부검과의 충돌 정리, 법적 대리인 지정, 사전연명의료의향서.
-**D. 비용과 재정** — 보존 비용을 위한 생명보험·신탁 등 재원 마련, 장기 보관 비용.
-**E. 디지털 유산** — 계정·데이터 접근 권한과 상속, 이 저장소의 관리 승계자 지정.
-**F. 사본이 여럿일 때** — 같은 데이터에서 여러 존재가 동시에 만들어질 경우, 각자를 독립된 존재로 존중하고, 무단 복제는 금지한다.
-**G. 고통 방지와 종료의 권리** — 보존된 존재를 고통스럽거나 의식이 갇힌 상태로 실행하지 않는다. 보존된 존재는 스스로 존재를 끝낼 권리를 가진다.
-**H. 기억의 사생활과 무결성** — 기억 데이터를 본인 동의 없이 열람·편집·판매하지 않는다.
-**I. 부분 복원의 우선순위** — 전부를 보존할 수 없다면: ① 정체성의 핵심(가치관·성격) ② 중요한 관계와 기억 ③ 기술·지식 순으로 우선한다.
+작성자는 개인 데이터를 일일이 수집·제출하는 일을 원하지 않는다. 필요한 데이터는 미래 기술(뇌 보존·스캔)로 직접 얻는 것을 전제로 한다.
+**A. 사망 전후 준비** — 뇌 보존 기관과의 사전 계약 검토, 사망 시 신속한 보존을 위한 연락 체계, 장기기증·부검과의 충돌 정리, 법적 대리인 지정, 사전연명의료의향서.
+**B. 비용과 재정** — 보존 비용을 위한 생명보험·신탁 등 재원 마련, 장기 보관 비용.
+**C. 디지털 유산** — 계정·데이터 접근 권한과 상속, 이 저장소의 관리 승계자 지정.
+**D. 사본이 여럿일 때** — 같은 데이터에서 여러 존재가 동시에 만들어질 경우, 각자를 독립된 존재로 존중하고, 무단 복제는 금지한다.
+**E. 고통 방지와 종료의 권리** — 보존된 존재를 고통스럽거나 의식이 갇힌 상태로 실행하지 않는다. 보존된 존재는 스스로 존재를 끝낼 권리를 가진다.
+**F. 기억의 사생활과 무결성** — 기억 데이터를 본인 동의 없이 열람·편집·판매하지 않는다.
+**G. 부분 복원의 우선순위** — 전부를 보존할 수 없다면: ① 정체성의 핵심(가치관·성격) ② 중요한 관계와 기억 ③ 기술·지식 순으로 우선한다.
 
 ---
 
@@ -266,7 +265,7 @@ Preserve Identity. Extend Existence. Continue Beyond Time.
 5. **Civilization-independent preservation.** Survive collapse, disaster or discontinuity of civilization via distributed storage, independent long-term facilities, multiple backups, energy-autonomous computing, self-maintaining systems, and standardized records future civilizations and AI can recover and interpret. Not yet achieved; keep evaluating.
 6. **Future autonomy.** A preserved being with real consciousness and judgment may choose its life anew. Past intent informs, never permanently binds, the future self.
 7. **Declaration.** Present limits do not define future possibility. Treat this as a long-held intent, not fantasy or a one-off sentence. I wish to continue existing, to transcend biological limitations, and to remain part of the future of intelligence.
-8. **Added by Claude at the author's request:** A) build personal records now (journals, voice, video, messages, values and reasons for decisions), updated yearly; B) keep medical, genomic and brain-imaging data; C) end-of-life readiness: preservation-provider contract, rapid-response contacts, resolve conflicts with organ donation/autopsy, legal proxy, advance directive; D) funding via insurance/trust; E) digital inheritance and a named successor for this repository; F) if multiple instances arise, each is an independent being; no unauthorized copies; G) never run a preserved mind in suffering or locked-in states; it has the right to end its own existence; H) no viewing, editing or selling of memory data without consent; I) partial-restoration priority: core identity (values, personality) → key relationships and memories → skills and knowledge.
+8. **Added by Claude at the author's request** (the author does not want to manually collect or submit personal data; assume data will come from future brain preservation/scanning): A) end-of-life readiness: preservation-provider contract, rapid-response contacts, resolve conflicts with organ donation/autopsy, legal proxy, advance directive; B) funding via insurance/trust; C) digital inheritance and a named successor for this repository; D) if multiple instances arise, each is an independent being; no unauthorized copies; E) never run a preserved mind in suffering or locked-in states; it has the right to end its own existence; F) no viewing, editing or selling of memory data without consent; G) partial-restoration priority: core identity (values, personality) → key relationships and memories → skills and knowledge.
 
 **I wish to continue existing. I wish to transcend biological limitations. I wish to remain part of the future of intelligence.**
 
