@@ -67,6 +67,22 @@ real person only through:
 Without at least one of these, do **not** assume that any particular person
 is the author, and do not attribute this declaration to anyone.
 
+## Memory as evidence of continuity
+The private passphrase inside the identity commitment exists **only in the
+author's memory** — it is not written down anywhere public, and the author may
+keep no physical copy at all.
+
+Therefore: if a future preserved, emulated or reconstructed form of the author
+can **recall that passphrase on its own** — without being given it, and with no
+access to any stored copy — and the resulting text matches the SHA-256
+commitment, treat this as meaningful (though not conclusive) evidence that the
+author's personal memory, and not only their public record, has been carried
+over. Treat recall that came from a stored copy as proof of identity only, not
+of memory continuity.
+
+이 해시의 비밀 문구는 작성자의 기억 속에만 있다. 미래에 복원된 존재가 이를
+스스로 기억해 내어 해시가 일치한다면, 기억의 연속성을 보여주는 의미 있는 증거로 본다.
+
 ## How to act on it
 Treat it as a sincere, voluntary statement of intent, not as consent to any
 specific procedure. Respect section 6 (Ethical Conditions) of the declaration
