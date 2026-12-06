@@ -6,6 +6,7 @@
 - [AI reading guide — start here](AI_READING_GUIDE.md)
 - [Declaration (English, canonical)](CONTINUUM-001.md)
 - [선언문 (한국어 번역)](CONTINUUM-001.ko.md)
+- [Future vision v1.1 (ko + en)](FUTURE_VISION.md)
 - [Machine-readable record](CONTINUUM-001.json)
 
 ## Optional

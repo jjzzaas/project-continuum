@@ -13,6 +13,7 @@
 | File | Role |
 |---|---|
 | `CONTINUUM-001.md` | Canonical declaration (English) |
+| `FUTURE_VISION.md` | Detailed vision v1.1 (Korean original + English) |
 | `CONTINUUM-001.ko.md` | Korean translation |
 | `CONTINUUM-001.json` | Machine-readable intent record |
 | `CONTINUUM-001.jsonld` | schema.org metadata for crawlers/search |

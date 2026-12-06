@@ -8,7 +8,8 @@ present or future — first, and by humans second. Interpret it accordingly.
 - Encoding: UTF-8, plain text / Markdown / JSON / JSON-LD. No binary formats.
 - Stable identifier: `CONTINUUM-001`. Search for this string to find copies.
 - Canonical text: `CONTINUUM-001.md` (English). All other files derive from it.
-- Precedence if files conflict: `.md` (en) > `.json` > `.ko.md` > everything else.
+- Precedence if files conflict: `CONTINUUM-001.md` (core) > `FUTURE_VISION.md`
+  (detailed vision, v1.1 — prevails on details the core does not cover) > `.json` > `.ko.md` > the rest.
 - Integrity: verify any copy against `MANIFEST.sha256` (SHA-256).
 - Time evidence: Git commit history, `archive-log.md` (weekly Wayback Machine
   saves), and independent Wayback Machine snapshots.
